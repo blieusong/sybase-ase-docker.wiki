@@ -29,3 +29,9 @@ CREATE TABLE xxx (
     ...
 ) WITH identity_gap = 20000
 ```
+
+## Activate Bulk Copy
+```sql
+sp_dboption '<database_name>', 'select into/bulkcopy', true
+go
+```
