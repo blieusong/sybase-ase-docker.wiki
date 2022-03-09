@@ -50,7 +50,7 @@ go
 sp_configure 'default sortorder id', 50
 go
 ```
-Then restart the server twice.
+Restart the server once. It applies the change and shutdown. Start it again.
 
 ### back to ISO-8859-1
 ```sql
@@ -59,4 +59,4 @@ go
 sp_configure 'default sortorder id', 50
 go
 ```
-Then restart the server twice.
+Restart the server once. It applies the change and shutdown. Start it again.
