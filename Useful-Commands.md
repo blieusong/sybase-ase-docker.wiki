@@ -35,3 +35,28 @@ CREATE TABLE xxx (
 sp_dboption '<database_name>', 'select into/bulkcopy', true
 go
 ```
+
+## Changing the charset 
+### to UTF-8
+From the command line
+```console
+$ charset -Usa -SSYBASE -P binary.srt utf8
+```
+
+Then in SQL
+```sql
+sp_configure 'default character set', 190
+go
+sp_configure 'default sortorder id', 50
+go
+```
+Then restart the server twice.
+
+### back to ISO-8859-1
+```sql
+sp_configure 'default character set', 1
+go
+sp_configure 'default sortorder id', 50
+go
+```
+Then restart the server twice.
