@@ -40,7 +40,7 @@ go
 ### to UTF-8
 From the command line
 ```console
-$ charset -Usa -SSYBASE -P binary.srt utf8
+$ charset -Usa -Psybase -SDB_TEST binary.srt utf8
 ```
 
 Then in SQL
